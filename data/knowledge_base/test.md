@@ -1,0 +1,1 @@
+Test rule: Always say hello.
